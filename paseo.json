@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "check:manifest": {
+      "type": "script",
+      "command": "python3 -c \"import json,os,sys; missing=[f['path'] for f in json.load(open('maps.json'))['files'] if not os.path.exists(f['path'])]; print('\\n'.join(missing)) if missing else print('maps.json: all paths exist'); sys.exit(bool(missing))\""
+    }
+  }
+}
