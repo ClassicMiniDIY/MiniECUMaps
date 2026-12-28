@@ -25,9 +25,9 @@ The maps here are the public mirror of what's sold at https://store.classicminid
 | `.hlgzip`                                            | Haltech compressed PC log archive                                     |
 | `.xlsx`                                              | Excel — the `D400 to Haltech.xlsx` pin-mapping spreadsheet            |
 
-The **only files Claude should hand-edit** are:
+The **only files agents should hand-edit** are:
 - `*.yml` under `diagrams/` (WireViz sources — see workflow below)
-- `README.md`, `CLAUDE.md`, and other markdown
+- `README.md`, `CLAUDE.md` (`AGENTS.md`), and other markdown
 - `maps.json` (the machine-readable catalog — see below)
 - `.gitignore`, `.gitattributes`, `.github/FUNDING.yml`
 
